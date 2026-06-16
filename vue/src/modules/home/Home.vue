@@ -78,7 +78,7 @@ watch(fetchContactsError, (newError) => {
 <template>
     <div class="min-h-screen bg-slate-950 text-slate-100 font-sans relative overflow-hidden pb-16">
         <!-- Cyber Background Grid -->
-        <div class="absolute inset-0 bg-[linear-gradient(to_right,#0f172a_1px,transparent_1px),linear-gradient(to_bottom,#0f172a_1px,transparent_1px)] bg-[size:4rem_4rem] [mask-image:radial-gradient(ellipse_60%_50%_at_50%_50%,#000_70%,transparent_100%)] pointer-events-none"></div>
+        <div class="absolute inset-0 bg-[linear-gradient(to_right,#0f172a_1px,transparent_1px),linear-gradient(to_bottom,#0f172a_1px,transparent_1px)] bg-size-[4rem_4rem] mask-[radial-gradient(ellipse_60%_50%_at_50%_50%,#000_70%,transparent_100%)] pointer-events-none"></div>
         <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[600px] h-[300px] bg-[#42b883]/5 blur-[120px] rounded-full pointer-events-none"></div>
 
         <!-- Navigation Bar -->
@@ -121,7 +121,7 @@ watch(fetchContactsError, (newError) => {
                 <h2 class="text-3xl font-extrabold font-mono text-white tracking-wider uppercase mb-1">
                     WELCOME_TO_RCONTACTS
                 </h2>
-                <p class="text-slate-400 text-sm max-w-md mx-auto font-mono text-xs uppercase tracking-wider text-slate-500">
+                <p class="max-w-md mx-auto font-mono text-xs uppercase tracking-wider text-slate-500">
                     // CENTRALIZED_DIRECTORY_DECRYPTED
                 </p>
             </div>
@@ -147,7 +147,7 @@ watch(fetchContactsError, (newError) => {
                 <!-- Add Button -->
                 <button
                     @click="handleAdd"
-                    class="relative group overflow-hidden bg-gradient-to-r from-[#42b883] to-[#35495e] text-slate-950 font-bold font-mono text-xs uppercase px-5 py-2.5 rounded-lg hover:shadow-[0_0_20px_rgba(66,184,131,0.35)] transition-all duration-300 flex items-center justify-center gap-2 cursor-pointer"
+                    class="relative group overflow-hidden bg-linear-to-r from-[#42b883] to-[#35495e] text-slate-950 font-bold font-mono text-xs uppercase px-5 py-2.5 rounded-lg hover:shadow-[0_0_20px_rgba(66,184,131,0.35)] transition-all duration-300 flex items-center justify-center gap-2 cursor-pointer"
                 >
                     <span class="absolute inset-0 bg-white/20 -translate-x-full group-hover:translate-x-full transition-transform duration-1000 ease-out"></span>
                     <Icon icon="lucide:user-plus" class="text-sm" />

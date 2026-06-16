@@ -49,7 +49,7 @@ function closeModal() {
   <div class="fixed inset-0 bg-slate-950/70 backdrop-blur-sm flex items-center justify-center z-50 p-4" @click.self="closeModal">
     <div class="relative bg-slate-900/95 border border-slate-800 rounded-xl p-6 w-full max-w-md shadow-[0_0_30px_rgba(0,0,0,0.6)] overflow-hidden">
       <!-- Top Tech Bar accent -->
-      <div class="absolute top-0 left-0 right-0 h-[2px] bg-gradient-to-r from-transparent via-[#42b883] to-transparent"></div>
+      <div class="absolute top-0 left-0 right-0 h-0.5 bg-linear-to-r from-transparent via-[#42b883] to-transparent"></div>
       
       <!-- Tech Decors -->
       <div class="absolute top-2 right-4 font-mono text-[8px] text-slate-700 select-none">NODE_EDIT_PORT</div>
@@ -64,7 +64,7 @@ function closeModal() {
       <form @submit.prevent="handleSave" class="space-y-4">
         <!-- Name Input -->
         <div>
-          <label class="block text-xs font-bold font-mono uppercase text-slate-400 mb-1.5 tracking-wider flex justify-between">
+          <label class=" text-xs font-bold font-mono uppercase text-slate-400 mb-1.5 tracking-wider flex justify-between">
             <span>FULL_NAME</span>
             <span class="text-slate-600">*REQUIRED</span>
           </label>
@@ -82,7 +82,7 @@ function closeModal() {
 
         <!-- Email Input -->
         <div>
-          <label class="block text-xs font-bold font-mono uppercase text-slate-400 mb-1.5 tracking-wider flex justify-between">
+          <label class="text-xs font-bold font-mono uppercase text-slate-400 mb-1.5 tracking-wider flex justify-between">
             <span>EMAIL_ADDRESS</span>
             <span class="text-slate-600">//OPTIONAL</span>
           </label>
@@ -99,7 +99,7 @@ function closeModal() {
 
         <!-- Phone Input -->
         <div>
-          <label class="block text-xs font-bold font-mono uppercase text-slate-400 mb-1.5 tracking-wider flex justify-between">
+          <label class="text-xs font-bold font-mono uppercase text-slate-400 mb-1.5 tracking-wider flex justify-between">
             <span>PHONE_NUMBER</span>
             <span class="text-slate-600">*REQUIRED</span>
           </label>
@@ -127,7 +127,7 @@ function closeModal() {
           
           <button 
             type="submit" 
-            class="relative group overflow-hidden bg-gradient-to-r from-[#42b883] to-[#35495e] text-slate-950 font-bold font-mono text-xs uppercase px-5 py-2 rounded-lg hover:shadow-[0_0_15px_rgba(66,184,131,0.3)] transition-all duration-300 flex items-center justify-center gap-1.5 cursor-pointer"
+            class="relative group overflow-hidden bg-linear-to-r from-[#42b883] to-[#35495e] text-slate-950 font-bold font-mono text-xs uppercase px-5 py-2 rounded-lg hover:shadow-[0_0_15px_rgba(66,184,131,0.3)] transition-all duration-300 flex items-center justify-center gap-1.5 cursor-pointer"
             :disabled="isUpdatingContact"
           >
             <Icon v-if="isUpdatingContact" icon="line-md:loading-twotone-loop" class="text-slate-950 text-xs" />
