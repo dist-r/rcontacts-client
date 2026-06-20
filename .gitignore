@@ -5,3 +5,5 @@
 **/.vs
 **/wwwroot/sample-data
 **/dist
+**/.vscode
+**/.next

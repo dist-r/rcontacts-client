@@ -56,7 +56,7 @@ export const deleteContact = async (contactId) => {
     }
   }
 }
-
+  
 export const updateContact = async (contactId, name, email, phone) => {
   try {
     const response = await api.put(`/contacts/${contactId}`, {

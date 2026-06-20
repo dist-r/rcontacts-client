@@ -8,11 +8,15 @@ import NotFoundPage from "../modules/404/NotFoundPage";
 import RouteLayout from "./RouteLayout";
 import ErrorPage from "../modules/Error/ErrorPage";
 
+const isDevelop = import.meta.env.MODE === "development"
+
 const router = createBrowserRouter([
   {
     path: "/",
     element: <RouteLayout />,
-    errorElement: <ErrorPage />,
+    errorElement: isDevelop ? <ErrorPage /> : <div className="flex h-screen items-center justify-center bg-gradient-to-br from-purple-100 via-white to-pink-100">
+      <h1 className="text-4xl font-bold text-center">Ooops.. Terjadi Kesalahan</h1>
+    </div>,
     children: [
       {
         index: true,
